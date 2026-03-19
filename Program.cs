@@ -1,7 +1,5 @@
 ﻿//SMART ATM SIMULATION PROJECT
 
-using System;
-
 int attempts = 0;
 int maxAttempts = 3;
 

@@ -1,0 +1,15 @@
+C:\Users\HP\RiderProjects\ATMconsole\bin\Debug\net8.0\ATMconsole.exe
+C:\Users\HP\RiderProjects\ATMconsole\bin\Debug\net8.0\ATMconsole.deps.json
+C:\Users\HP\RiderProjects\ATMconsole\bin\Debug\net8.0\ATMconsole.runtimeconfig.json
+C:\Users\HP\RiderProjects\ATMconsole\bin\Debug\net8.0\ATMconsole.dll
+C:\Users\HP\RiderProjects\ATMconsole\bin\Debug\net8.0\ATMconsole.pdb
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ATMconsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ATMconsole.AssemblyInfoInputs.cache
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ATMconsole.AssemblyInfo.cs
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ATMconsole.csproj.CoreCompileInputs.cache
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ATMconsole.sourcelink.json
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ATMconsole.dll
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\refint\ATMconsole.dll
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ATMconsole.pdb
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ATMconsole.genruntimeconfig.cache
+C:\Users\HP\RiderProjects\ATMconsole\obj\Debug\net8.0\ref\ATMconsole.dll

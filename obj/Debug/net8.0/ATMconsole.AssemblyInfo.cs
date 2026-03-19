@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ATMconsole")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9696f9e809f9d0da236a059043f48bf5ddd66741")]
 [assembly: System.Reflection.AssemblyProductAttribute("ATMconsole")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ATMconsole")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
